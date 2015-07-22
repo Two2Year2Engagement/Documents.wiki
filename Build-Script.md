@@ -3,7 +3,15 @@
 ## Introdução
 Build em inglês é construir, então um script de "build" vai construir a aplicação para que ela possa rodar. Em uma aplicação Java Standalone para que ela possa ser executável é preciso construir um arquivo com extensão ".jar", portanto o script irá gerar ao final de sua execução este arquivo.
 
+## Objetivos
+Os objetivos ao se construir um script de build são:
 
+* Gerar arquivos executáveis ou que sejam possíveis de serem executados por um servidor de aplicação. 
+* Compilar os arquivos da aplicação, se forem necessários serem compilados.
+* Gerenciar os arquivos de configuração da aplicação exemplo properties e xml.
+* Executar os testes da aplicação e gerar os respectivos reportes.
+* Executar plugins de análise de código, exemplo findbugs, checkstyle e pmd, e gerar os respectivos reportes em html.
+* Gerenciar os módulos da aplicação, caso a aplicação tenha mais de um módulo.
 
 ![Build Graph Execution](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)
 Referência: [Gradle Tutorial](https://docs.gradle.org/current/userguide/java_plugin.html)
