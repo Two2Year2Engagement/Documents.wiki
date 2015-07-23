@@ -1,0 +1,36 @@
+|Component|Data Model|Interface Implementations|
+| ------------- |:-------------:| -----:|
+|AbstractButton|ButtonModel|DefaultButtonModel|
+|JColorChooser| ColorSelectionModel |DefaultColorSelectionModel|
+|JComboBox| ComboBoxModel| N/A|
+||MutableComboBoxModel |DefaultComboBoxModel|
+|JFileChooser |ListModel| BasicDirectoryModel|
+|JList| ListModel| AbstractListModel|
+|||DefaultListModel|
+||ListSelectionModel| DefaultListSelectionModel|
+|JMenuBar| SingleSelectionModel |DefaultSingleSelectionModel|
+|JPopupMenu| SingleSelectionModel| DefaultSingleSelectionModel|
+|JProgressBar| BoundedRangeModel| DefaultBoundedRangeModel|
+|JScrollBar| BoundedRangeModel| DefaultBoundedRangeModel|
+|JSlider| BoundedRangeModel| DefaultBoundedRangeModel|
+|JSpinner |SpinnerModel |AbstractSpinnerModel|
+|||SpinnerDateModel|
+|||SpinnerListModel|
+|||SpinnerNumberModel|
+|JTabbedPane| SingleSelectionModel| DefaultSingleSelectionModel|
+|JTable |TableModel |AbstractTableModel|
+|||DefaultTableModel|
+||TableColumnModel| DefaultTableColumnModel|
+||ListSelectionModel| DefaultListSelectionModel|
+|JTextComponent| Document| AbstractDocument|
+|||PlainDocument|
+|||StyledDocument|
+|||DefaultStyleDocument|
+|||HTMLDocument|
+|JToggleButton| ButtonModel| JToggleButton|
+|||ToggleButtonModel|
+|JTree |TreeModel| DefaultTreeModel|
+|||TreeSelectionModel| DefaultTreeSelectionModel|
+|||JTree.EmptySelectionModel|
+
+Referência:[2005]John Zukowski- The Definitive Guide to Java Swing
