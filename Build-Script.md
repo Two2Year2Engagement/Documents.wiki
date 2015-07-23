@@ -3,6 +3,11 @@
 ## Introdução
 Build em inglês é construir, então um script de "build" vai construir a aplicação para que ela possa rodar. Em uma aplicação Java Standalone para que ela possa ser executável é preciso construir um arquivo com extensão ".jar", portanto o script irá gerar ao final de sua execução este arquivo.
 
+What Is a Build?
+A build is much more than a compile (or its dynamic language variations). A build may consist of the compilation, testing, inspection, and deployment—among other things. A build acts as the process for putting source code together and verifying that the software works as a cohesive unit.
+
+Referência: [2007] Steve Matyas - Continuous Integration Software Quality And Reducing Risk
+
 ## Objetivos
 Os objetivos ao se construir um script de build são:
 
