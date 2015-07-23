@@ -37,3 +37,9 @@
 |||JTree.EmptySelectionModel|
 
 Referência:[2005]John Zukowski- The Definitive Guide to Java Swing
+
+
+
+```Java
+public class JTable extends JComponent implements TableModelListener{}
+```
