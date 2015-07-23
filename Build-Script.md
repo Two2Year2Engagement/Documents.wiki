@@ -22,6 +22,7 @@ Os objetivos ao se construir um script de build são:
 * package
 * install
 * deploy
+
 Refenrência: [Introdução ao ciclo de vida do Maven](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
 
 ![Build Graph Execution](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)
