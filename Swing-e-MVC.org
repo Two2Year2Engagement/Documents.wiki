@@ -1,5 +1,5 @@
 |Component|Data Model|Interface Implementations|
-| ------------- |:-------------:| -----:|
+| -------------: |:-------------:| -----:|
 |AbstractButton|ButtonModel|DefaultButtonModel|
 |JColorChooser| ColorSelectionModel |DefaultColorSelectionModel|
 |JComboBox| ComboBoxModel| N/A|
@@ -30,7 +30,7 @@
 |JToggleButton| ButtonModel| JToggleButton|
 |||ToggleButtonModel|
 |JTree |TreeModel| DefaultTreeModel|
-|||TreeSelectionModel| DefaultTreeSelectionModel|
+||TreeSelectionModel| DefaultTreeSelectionModel|
 |||JTree.EmptySelectionModel|
 
 Referência:[2005]John Zukowski- The Definitive Guide to Java Swing
