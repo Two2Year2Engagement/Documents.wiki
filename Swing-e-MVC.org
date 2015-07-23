@@ -1,4 +1,5 @@
 |Component|Data Model|Interface Implementations|
+|||
 |AbstractButton|ButtonModel|DefaultButtonModel|
 |JColorChooser| ColorSelectionModel |DefaultColorSelectionModel|
 |JComboBox| ComboBoxModel| N/A|
