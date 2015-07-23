@@ -1,3 +1,6 @@
+[[http://www.joshholmes.com/blog/content/binary/WindowsLiveWriter/BuildingaSimplePhotoGall.NETMVCFramework_113D2/image_6.png]]
+
+
 |Component|Data Model|Interface Implementations|
 |||
 |AbstractButton|ButtonModel|DefaultButtonModel|
