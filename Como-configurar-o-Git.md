@@ -34,7 +34,7 @@
 
 `clip < ~/.ssh/id_rsa.pub`
 
-Copies the contents of the id_rsa.pub file to your clipboard
+`Copies the contents of the id_rsa.pub file to your clipboard`
 ##### Step 5: Test connection
 
 `ssh -T git@github.com`
