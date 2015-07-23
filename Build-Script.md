@@ -13,5 +13,9 @@ Os objetivos ao se construir um script de build são:
 * Executar plugins de análise de código, exemplo findbugs, checkstyle e pmd, e gerar os respectivos reportes em html.
 * Gerenciar os módulos da aplicação, caso a aplicação tenha mais de um módulo.
 
+## Ciclo de vida de um Script Build
+
+Refenrência: [Introdução ao ciclo de vida do Maven](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
+
 ![Build Graph Execution](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)
 Referência: [Gradle Tutorial](https://docs.gradle.org/current/userguide/java_plugin.html)
