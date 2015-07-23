@@ -14,7 +14,14 @@ Os objetivos ao se construir um script de build são:
 * Gerenciar os módulos da aplicação, caso a aplicação tenha mais de um módulo.
 
 ## Ciclo de vida de um Script Build
-
+* clean
+* init
+* validate
+* compile
+* teste
+* package
+* install
+* deploy
 Refenrência: [Introdução ao ciclo de vida do Maven](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
 
 ![Build Graph Execution](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)
