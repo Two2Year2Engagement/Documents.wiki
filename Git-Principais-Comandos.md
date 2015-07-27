@@ -34,6 +34,10 @@ Para pegar um branch da origin:
 
 `git fetch origin nomeDoBranch:nomeDoBranch`
 
+Para dar merge:
+
+`git merge nomeDoBranch`
+
 Para conectar um repo a uma origin:
 
 `git remote originConnectionString`
