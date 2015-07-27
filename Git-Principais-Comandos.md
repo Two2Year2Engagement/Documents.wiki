@@ -26,3 +26,19 @@ Para ir para o branch:
 
 `git checkout nomeDoBranch`
 
+Para commitar umbranch na origin:
+
+`git push origin nomeDoBranch`
+
+Para pegar um branch da origin:
+
+`git fetch origin nomeDoBranch:nomeDoBranch`
+
+Para conectar um repo a uma origin:
+
+`git remote originConnectionString`
+
+Para deletar algo na origin:
+
+`git rm --cached nomeDoArquivo`
+
