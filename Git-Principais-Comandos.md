@@ -40,7 +40,7 @@ Para dar merge:
 
 Para conectar um repo a uma origin:
 
-`git remote originConnectionString`
+`git remote add originConnectionString`
 
 Para deletar algo na origin:
 
